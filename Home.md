@@ -1,7 +1,5 @@
 # Remote thermometer blog
-## Test circuit
-It works
-![Test circuit](https://github.com/m-xor/Thermometer_hardware/blob/master/photos/test_circuit.JPG)
+
 ## How display board and main board fit to case
 Template of main board made for checking
 ![Main PCB template](https://github.com/m-xor/Thermometer_hardware/blob/master/photos/template.JPG)
