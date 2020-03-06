@@ -1,7 +1,8 @@
 # Remote thermometer blog
-* [[Link Text|Checking board fitting]]
-* [[LCD PCB|LCD PCB]]
 * [[Test circuit|Test Circuit]]
+* [[How board fit to the case|Checking board fitting]]
+* [[Finished LCD PCB|LCD PCB]]
+
 
 
 
