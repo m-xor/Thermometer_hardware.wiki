@@ -1,1 +1,1 @@
-https://github.com/m-xor/Thermometer_hardware/wiki
+[[Home|Home]]
