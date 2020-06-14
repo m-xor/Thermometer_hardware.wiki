@@ -1,4 +1,5 @@
 # Remote thermometer blog
+* [[Finish|Finish]]
 * [[Main Board Assembly|Assembly]]
 * [[Main Board Fabrication|Fabrication]]
 * [[Test circuit|Test Circuit]]
